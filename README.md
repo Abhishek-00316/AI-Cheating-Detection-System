@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ ProctorAI Elite — Gemini AI Powered
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -33,3 +34,7 @@ pip install -r requirements.txt
 
 # Run application
 streamlit run app.py
+=======
+# AI-Cheating-Detection-System
+AI-based cheating detection system using computer vision, audio analysis, and automated reporting.
+>>>>>>> 29f520e622b712391a18a1540474dcdcc9a7e183
